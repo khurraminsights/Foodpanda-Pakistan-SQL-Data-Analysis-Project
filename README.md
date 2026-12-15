@@ -1,4 +1,13 @@
-# Foodpanda-Pakistan-SQL-Data-Analysis-Project
+# Foodpanda Pakistan · Order and customer analysis
+
+Follow the order records from the SQL script into the written report. Compare order volume with distinct customers to distinguish repeat activity from growth in the customer base.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [Foodpanda_Pakistan.sql](./Foodpanda_Pakistan.sql)
+- [Foodpanda Pakistan.pdf](./Foodpanda%20Pakistan.pdf)
 
 <img width="2154" height="730" alt="Foodpanda Pakistan Analytics Banner" src="https://github.com/user-attachments/assets/aadeb6b6-fe51-4fb3-aebe-ddb78542888a" />
 
@@ -6,7 +15,6 @@
 
 ![Foodpanda Pakistan SQL Analytics — portfolio cover](assets/foodpanda-sql-banner.png)
 
-# Foodpanda Pakistan | SQL Operations & Customer Analytics
 
 **Order performance · Restaurant insights · Delivery operations · Customer spending**
 
@@ -242,6 +250,3 @@ These are **testable next steps**, not proven financial outcomes:
 *Independent educational analysis — no endorsement or access to Foodpanda internal data implied.*
 
 </div>
-
-
-
