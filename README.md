@@ -13,7 +13,7 @@ Follow the order records from the SQL script into the written report. Compare or
 
 <div align="center">
 
-![Foodpanda Pakistan SQL Analytics — portfolio cover](assets/foodpanda-sql-banner.png)
+
 
 
 **Order performance · Restaurant insights · Delivery operations · Customer spending**
